@@ -1,0 +1,926 @@
+{
+  "overview": {
+    "en": "Start here",
+    "es": "Inicio"
+  },
+  "inputs": {
+    "en": "Enter numbers",
+    "es": "Introducir datos"
+  },
+  "compare": {
+    "en": "Compare costs",
+    "es": "Comparar costos"
+  },
+  "allocation": {
+    "en": "Split the bill",
+    "es": "Repartir los costos"
+  },
+  "equity": {
+    "en": "Contributions and risks",
+    "es": "Aportes y riesgos"
+  },
+  "forecast": {
+    "en": "3–5 year forecast",
+    "es": "Proyección de 3 a 5 años"
+  },
+  "export": {
+    "en": "Download files",
+    "es": "Descargar archivos"
+  },
+  "method": {
+    "en": "How the math works",
+    "es": "Cómo se hacen los cálculos"
+  },
+  "about": {
+    "en": "About",
+    "es": "Acerca de"
+  },
+  "strap": {
+    "en": "Shared studio budget",
+    "es": "Presupuesto de un estudio compartido"
+  },
+  "navigate": {
+    "en": "Pages",
+    "es": "Páginas"
+  },
+  "intro": {
+    "en": "Would sharing a studio save money? Start with either sample below.",
+    "es": "¿Compartir un estudio ahorraría dinero? Empiece con uno de los ejemplos."
+  },
+  "privacy": {
+    "en": "No accounts, database, or analytics added by this app. Entries and uploads are processed in the current session; the app does not save them on disk. Download your own copy before leaving. A hosting provider may keep infrastructure logs. Use aliases and omit personal information.",
+    "es": "Esta aplicación no usa cuentas, bases de datos ni analítica propia. Los datos y archivos se procesan en la sesión actual; la aplicación no los guarda en disco. Descargue una copia antes de salir. El proveedor de alojamiento puede mantener registros técnicos. Use seudónimos y omita datos personales."
+  },
+  "start": {
+    "en": "Open **Compare costs** to see the result for each instructor. Then use **Split the bill** to try a different rule.",
+    "es": "Abra **Comparar costos** para ver el resultado de cada instructor. En **Repartir los costos**, pruebe otra regla."
+  },
+  "sample3": {
+    "en": "Load sample: 3 instructors",
+    "es": "Cargar ejemplo: 3 instructores"
+  },
+  "sample5": {
+    "en": "Load sample: 5 instructors",
+    "es": "Cargar ejemplo: 5 instructores"
+  },
+  "sample_note": {
+    "en": "Chicago-area examples use fictional aliases and illustrative inputs, not quotes or instructor interviews.",
+    "es": "Los ejemplos de Chicago usan seudónimos y cifras ilustrativas, no cotizaciones ni entrevistas con instructores."
+  },
+  "input_intro": {
+    "en": "Start with the fields you see. Open the section below them for other assumptions. Save changes before opening another page. Loading a sample or file replaces the current numbers.",
+    "es": "Empiece con los campos visibles. Abra la sección de abajo para ver otros supuestos. Guarde los cambios antes de cambiar de página. Cargar un ejemplo o un archivo reemplaza los datos actuales."
+  },
+  "members": {
+    "en": "Instructors",
+    "es": "Instructores"
+  },
+  "shared": {
+    "en": "Shared setting",
+    "es": "Configuración compartida"
+  },
+  "file": {
+    "en": "Import a file",
+    "es": "Importar un archivo"
+  },
+  "member": {
+    "en": "Instructor",
+    "es": "Instructor"
+  },
+  "choose_member": {
+    "en": "Select instructor",
+    "es": "Seleccione un instructor"
+  },
+  "save_member": {
+    "en": "Save instructor",
+    "es": "Guardar instructor"
+  },
+  "save_shared": {
+    "en": "Save shared setting",
+    "es": "Guardar configuración compartida"
+  },
+  "add": {
+    "en": "Add instructor",
+    "es": "Añadir instructor"
+  },
+  "remove": {
+    "en": "Remove selected instructor",
+    "es": "Eliminar instructor seleccionado"
+  },
+  "availability_help": {
+    "en": "Use Mon 18:00-21:00 or Mon 6-9pm; separate windows by semicolons. Use Mon, Tue, Wed, Thu, Fri, Sat, Sun as day codes.",
+    "es": "Use Mon 18:00-21:00 o Mon 6-9pm y separe las franjas con punto y coma. Use los códigos Mon, Tue, Wed, Thu, Fri, Sat y Sun."
+  },
+  "import_intro": {
+    "en": "CSV updates instructors and keeps the current shared setting. XLSX and JSON can include both. Use the supplied headers and add at least two instructor rows. If using the original starter workbook, fill Instructor Template to override the included samples.",
+    "es": "CSV actualiza los instructores y conserva la configuración compartida. XLSX y JSON pueden incluir ambas partes. Use los encabezados de la plantilla e incluya al menos dos instructores. En el archivo inicial, complete Instructor Template para usar sus datos en lugar de los ejemplos."
+  },
+  "upload": {
+    "en": "Scenario file (CSV, XLSX or JSON)",
+    "es": "Archivo del escenario (CSV, XLSX o JSON)"
+  },
+  "load": {
+    "en": "Load into session",
+    "es": "Cargar en la sesión"
+  },
+  "xlsx_template": {
+    "en": "Download input workbook",
+    "es": "Descargar plantilla Excel"
+  },
+  "csv_template": {
+    "en": "Download instructor CSV template",
+    "es": "Descargar plantilla CSV"
+  },
+  "ind_cost": {
+    "en": "Independent cost",
+    "es": "Costo independiente"
+  },
+  "shared_cost": {
+    "en": "Shared cost",
+    "es": "Costo en grupo"
+  },
+  "revenue": {
+    "en": "Revenue",
+    "es": "Ingresos"
+  },
+  "ind_net": {
+    "en": "Independent monthly net",
+    "es": "Resultado mensual independiente"
+  },
+  "shared_net": {
+    "en": "Shared monthly net",
+    "es": "Resultado mensual en grupo"
+  },
+  "saving": {
+    "en": "Savings",
+    "es": "Ahorro"
+  },
+  "saving_pct": {
+    "en": "Savings %",
+    "es": "Ahorro %"
+  },
+  "break_even_alone": {
+    "en": "Break-even students / class alone",
+    "es": "Alumnos por clase para cubrir costos, solo"
+  },
+  "break_even_shared": {
+    "en": "Break-even students / class shared",
+    "es": "Alumnos por clase para cubrir costos, en grupo"
+  },
+  "capacity": {
+    "en": "Studio capacity",
+    "es": "Capacidad del estudio"
+  },
+  "requested": {
+    "en": "Hours requested / available weekly",
+    "es": "Horas solicitadas / disponibles por semana"
+  },
+  "sublet": {
+    "en": "Modeled sublet per week",
+    "es": "Subarriendo semanal modelado"
+  },
+  "over_capacity": {
+    "en": "Teaching hours exceed the studio capacity. This plan needs a schedule or space change.",
+    "es": "Las horas de clase superan la capacidad. Este plan requiere ajustar el horario o el espacio."
+  },
+  "missing_hours": {
+    "en": "Some instructors have no availability grid. The conflict list is incomplete.",
+    "es": "Algunos instructores no tienen horarios registrados. La lista de conflictos está incompleta."
+  },
+  "collisions_note": {
+    "en": "Some requested windows overlap; verify the actual class schedule before signing a lease.",
+    "es": "Algunas franjas solicitadas coinciden. Verifique el horario real antes de firmar un contrato."
+  },
+  "day": {
+    "en": "Day",
+    "es": "Día"
+  },
+  "window": {
+    "en": "Window (local)",
+    "es": "Franja (hora local)"
+  },
+  "compare_note": {
+    "en": "USD per month unless shown otherwise. Net is before tax and includes the modeled value of admin time. Break-even rounds up to a whole student; a dash means the unit margin is not positive.",
+    "es": "USD por mes salvo indicación contraria. El resultado es antes de impuestos e incluye el valor estimado del tiempo administrativo. El punto de equilibrio se redondea hacia arriba; un guion indica un margen unitario no positivo."
+  },
+  "all_better": {
+    "en": "Everyone saves?",
+    "es": "¿Todos ahorran?"
+  },
+  "yes": {
+    "en": "Yes",
+    "es": "Sí"
+  },
+  "no": {
+    "en": "No",
+    "es": "No"
+  },
+  "gap_flags": {
+    "en": "Use vs. pay flags",
+    "es": "Alertas de uso y pago"
+  },
+  "spread": {
+    "en": "Savings spread",
+    "es": "Brecha de ahorro"
+  },
+  "afford_flags": {
+    "en": "Affordability flags",
+    "es": "Alertas de asequibilidad"
+  },
+  "share": {
+    "en": "Cost share",
+    "es": "Proporción del costo"
+  },
+  "usage": {
+    "en": "Space use",
+    "es": "Uso del espacio"
+  },
+  "gap": {
+    "en": "Cost less use (pp)",
+    "es": "Costo menos uso (pp)"
+  },
+  "allocated": {
+    "en": "Allocated pool",
+    "es": "Costo común asignado"
+  },
+  "retained_cost": {
+    "en": "Retained individual costs",
+    "es": "Costos individuales que se mantienen"
+  },
+  "affordability": {
+    "en": "Cost / revenue",
+    "es": "Costo / ingresos"
+  },
+  "alloc_note": {
+    "en": "A positive gap means someone pays a larger share of the bill than their share of studio hours. When the total behind a rule is zero, the bill is split evenly.",
+    "es": "Una diferencia positiva indica que alguien paga una proporción del costo mayor que su proporción de horas. Si la base de una regla suma cero, el costo se reparte por igual."
+  },
+  "equity_note": {
+    "en": "The contribution percentages are not voting rights. If instructors keep their own revenue, the surplus shown is savings they could agree to put into the group. It is not extra income.",
+    "es": "Los porcentajes de aportación no son derechos de voto. Si cada instructor conserva sus ingresos, el excedente es el ahorro que podrían aportar al grupo por acuerdo. No es un ingreso adicional."
+  },
+  "surplus": {
+    "en": "Modeled monthly surplus",
+    "es": "Excedente mensual estimado"
+  },
+  "reserve_add": {
+    "en": "Reserve contribution",
+    "es": "Aporte a la reserva"
+  },
+  "runway": {
+    "en": "Reserve runway (months)",
+    "es": "Cobertura de la reserva (meses)"
+  },
+  "retained_surplus": {
+    "en": "Retained surplus",
+    "es": "Excedente retenido"
+  },
+  "reserve_end": {
+    "en": "Ending reserve",
+    "es": "Reserva final"
+  },
+  "reserve_target": {
+    "en": "Target reserve",
+    "es": "Meta de reserva"
+  },
+  "sweat_value": {
+    "en": "Value of work",
+    "es": "Valor del trabajo"
+  },
+  "contribution": {
+    "en": "Total contribution",
+    "es": "Aporte total"
+  },
+  "ownership": {
+    "en": "Capital share",
+    "es": "Participación de capital"
+  },
+  "patronage": {
+    "en": "Patronage payment",
+    "es": "Reparto por participación"
+  },
+  "capital_return": {
+    "en": "Limited capital return",
+    "es": "Rendimiento limitado al capital"
+  },
+  "stress": {
+    "en": "Stress tests",
+    "es": "Pruebas de estrés"
+  },
+  "affected_member": {
+    "en": "Affected instructor",
+    "es": "Instructor afectado"
+  },
+  "exit_month": {
+    "en": "Exit in month",
+    "es": "Salida en el mes"
+  },
+  "repay_months": {
+    "en": "Repay over (months)",
+    "es": "Plazo de reembolso (meses)"
+  },
+  "shock": {
+    "en": "Scenario shock",
+    "es": "Choque del escenario"
+  },
+  "shock_base": {
+    "en": "Base case",
+    "es": "Caso base"
+  },
+  "shock_attendance": {
+    "en": "Attendance −20%",
+    "es": "Asistencia −20%"
+  },
+  "shock_rent": {
+    "en": "Rent +10%",
+    "es": "Alquiler +10%"
+  },
+  "shock_cancel": {
+    "en": "Two months of cancelled classes",
+    "es": "Dos meses de clases canceladas"
+  },
+  "shock_exit": {
+    "en": "Instructor exits",
+    "es": "Sale un instructor"
+  },
+  "inspect_month": {
+    "en": "Inspect month",
+    "es": "Examinar el mes"
+  },
+  "repayment": {
+    "en": "Exit repayment",
+    "es": "Reembolso de salida"
+  },
+  "reserve_gap": {
+    "en": "Negative reserves show a funding gap, not available borrowing.",
+    "es": "Una reserva negativa muestra una brecha de financiación, no un préstamo disponible."
+  },
+  "modeled_income": {
+    "en": "Modeled income",
+    "es": "Ingreso estimado"
+  },
+  "first_miss": {
+    "en": "First month below target",
+    "es": "Primer mes bajo la meta"
+  },
+  "month": {
+    "en": "Month",
+    "es": "Mes"
+  },
+  "shock_note": {
+    "en": "Cancellation removes group classes for two months but retains the instructor’s other income and base cost obligation. Exit removes their activity and allocates common costs again. Repayment uses the existing reserve first in the model. Income targets are pre-tax.",
+    "es": "La cancelación elimina las clases grupales durante dos meses, pero conserva los otros ingresos y la obligación de pagar costos fijos. La salida elimina la actividad del instructor y redistribuye los costos comunes. En el modelo, el reembolso se carga a la reserva. Las metas de ingresos son antes de impuestos."
+  },
+  "tornado": {
+    "en": "Income sensitivity vs. base (USD)",
+    "es": "Sensibilidad de ingresos frente al caso base (USD)"
+  },
+  "tornado_note": {
+    "en": "Attendance, rent and cancellation use the first shock month. Exit uses the selected exit month and includes the loss of the departing instructor’s income from the group total.",
+    "es": "Asistencia, alquiler y cancelación usan el primer mes del impacto. La salida usa el mes elegido e incluye la pérdida del ingreso del instructor saliente en el total del grupo."
+  },
+  "upfront": {
+    "en": "Upfront cost",
+    "es": "Costo inicial"
+  },
+  "cumulative": {
+    "en": "Cumulative savings after setup",
+    "es": "Ahorro acumulado tras inversión inicial"
+  },
+  "npv": {
+    "en": "Net present value",
+    "es": "Valor presente neto"
+  },
+  "payback": {
+    "en": "Payback month",
+    "es": "Mes de recuperación"
+  },
+  "not_reached": {
+    "en": "Not in horizon",
+    "es": "Fuera del horizonte"
+  },
+  "year": {
+    "en": "Year",
+    "es": "Año"
+  },
+  "shared_result": {
+    "en": "Shared annual result after setup",
+    "es": "Resultado anual en grupo tras inversión inicial"
+  },
+  "replacement": {
+    "en": "Equipment replacement",
+    "es": "Reposición de equipo"
+  },
+  "member_forecast": {
+    "en": "Per-instructor forecast",
+    "es": "Proyección por instructor"
+  },
+  "fit_informal": {
+    "en": "Informal cost-share: useful for a small trial. The leaseholder bears the primary lease obligation; agree on hours, approvals, and exit rules in writing.",
+    "es": "Reparto informal: útil para una prueba pequeña. El titular asume la obligación principal del alquiler; acuerden por escrito horas, autorizaciones y reglas de salida."
+  },
+  "fit_llc": {
+    "en": "Multi-member LLC: worth exploring when members want a shared lease and brand with written operating terms. Verify filing, tax, and liability details with a professional.",
+    "es": "LLC de varios miembros: vale la pena explorar si desean compartir contrato y marca con reglas escritas. Verifiquen los requisitos, impuestos y responsabilidades con un profesional."
+  },
+  "fit_coop": {
+    "en": "Worker cooperative: fits a group that wants democratic governance and patronage-based surplus sharing. Budget for meetings and member accounting; verify Illinois requirements.",
+    "es": "Cooperativa de trabajo: para grupos que desean gobernanza democrática y reparto según participación. Presupuesten reuniones y contabilidad de miembros y verifiquen los requisitos de Illinois."
+  },
+  "forecast_note": {
+    "en": "Three structures use the same core operations, with user-editable setup and administration assumptions. Annual results exclude depreciation and tax, include the replacement cycle, and show initial setup in Year 1. NPV treats setup at time zero. Payback uses even monthly savings within each year; replacement is smoothed within that year.",
+    "es": "Las tres estructuras comparten operaciones básicas, con gastos de inicio y administración editables. El resultado anual excluye depreciación e impuestos, incluye reposición y muestra la inversión inicial en el año 1. El VPN descuenta la inversión en el momento cero. Para recuperar la inversión, se reparte el ahorro de forma uniforme cada año, incluida la reposición."
+  },
+  "export_note": {
+    "en": "PDF: share a summary in English and Spanish. Excel: change assumptions or follow the formulas. JSON: save your inputs so you can open the same example again.",
+    "es": "PDF: comparta un resumen en inglés y español. Excel: cambie supuestos o revise las fórmulas. JSON: guarde los datos para volver a abrir el mismo ejemplo."
+  },
+  "prepare": {
+    "en": "Prepare PDF and Excel",
+    "es": "Preparar PDF y Excel"
+  },
+  "download_pdf": {
+    "en": "Download partnership summary PDF",
+    "es": "Descargar resumen de la alianza en PDF"
+  },
+  "download_xlsx": {
+    "en": "Download formula workbook",
+    "es": "Descargar libro con fórmulas"
+  },
+  "download_json": {
+    "en": "Download scenario JSON",
+    "es": "Descargar escenario JSON"
+  },
+  "logic1": {
+    "en": "**1. Monthly comparison.** Classes per month = weekly classes × teaching weeks ÷ 12. Revenue = classes × attendance × price per student + other income. Independent cost = rent + insurance + software + marketing + monthly equipment amortization + admin time + per-class and per-student costs + processing. Admin uses 52/12. Break-even includes fees, other income and direct costs; the shared allocation is held fixed in that calculation.",
+    "es": "**1. Comparación mensual.** Clases por mes = clases semanales × semanas lectivas ÷ 12. Ingresos = clases × asistencia × precio por alumno + otros ingresos. Costo independiente = alquiler + seguro + software + marketing + amortización del equipo + tiempo administrativo + costos de clase y de alumno + comisiones. El tiempo administrativo usa 52/12. El punto de equilibrio incluye comisiones, otros ingresos y costos directos. El reparto asignado se mantiene fijo en ese cálculo."
+  },
+  "logic2": {
+    "en": "**2. Shared costs and fairness.** Pool = lease, utilities, insurance, software, marketing, administration, events, equipment amortization and setup amortization, less sublet income limited to spare capacity. We apply all five weight rules. Each member adds retained costs and their assigned portion. Rounded portions sum exactly to the pool. The fairness flags are descriptive, not approvals.",
+    "es": "**2. Costos y equidad.** El fondo común suma alquiler, servicios, seguro, software, marketing, administración, eventos y amortización de equipo e inversión, menos subarriendo limitado a la capacidad libre. Se aplican cinco reglas. Cada miembro suma sus costos propios y la parte asignada. El redondeo conserva la suma total. Las alertas son descriptivas, no autorizaciones."
+  },
+  "logic3": {
+    "en": "**3. Equity and reserves.** Cash + equipment value + work hours × rate = capital account. Reserve comes first, then the selected patronage payout, optional capped LLC capital return, and retained surplus. Negative surplus reduces modeled reserves. The stress view shows the reserve balance, coverage and first month each active instructor falls below target.",
+    "es": "**3. Capital y reservas.** Efectivo + valor de equipo + horas de trabajo × tarifa = cuenta de capital. Se aporta primero a la reserva, luego al reparto según participación, al rendimiento limitado opcional de la LLC y al excedente retenido. Un excedente negativo reduce la reserva estimada. Las pruebas muestran saldo, cobertura y el primer mes bajo la meta."
+  },
+  "logic4": {
+    "en": "**4. Forecast.** Growth, escalators and inflation update each year. Startup equipment and buildout are up-front cash uses and are not amortized again here; replacements enter at each configured cycle. Independent equipment is treated as already owned, with no independent replacement modeled. NPV discounts annual operating savings and subtracts startup cash at time zero.",
+    "es": "**4. Proyección.** El crecimiento, los ajustes de alquiler y la inflación se aplican cada año. Equipo inicial y adecuación son desembolsos iniciales y no se amortizan de nuevo; las reposiciones entran según su ciclo. Se supone que el equipo independiente ya existe y no se reemplaza en este cálculo. El VPN descuenta el ahorro anual y resta la inversión inicial en el momento cero."
+  },
+  "logic5": {
+    "en": "**5. Data.** Inputs use USD and monthly outputs unless specified. Uploads are session-only. Excel reflects the scenario at export and recomputes core financial tables; schedule collisions and stress timelines are explicitly dated to the export scenario.",
+    "es": "**5. Datos.** Las cifras están en USD y por mes salvo indicación contraria. Los archivos solo se usan durante la sesión. Excel refleja el escenario exportado y recalcula las tablas financieras principales; los horarios y trayectorias de estrés son copias de ese escenario."
+  },
+  "glossary": {
+    "en": "**Glossary.** Break-even: minimum students per class to cover modeled costs. Patronage: distribution based on use or activity, not ownership. Runway: positive reserve ÷ monthly pooled fixed expense. NPV: today's value of future modeled savings minus the initial outlay.",
+    "es": "**Glosario.** Punto de equilibrio: mínimo de alumnos por clase para cubrir costos. Reparto por participación: distribución según uso o actividad, no propiedad. Cobertura: reserva positiva ÷ gasto fijo común mensual. VPN: valor actual del ahorro futuro estimado menos el desembolso inicial."
+  },
+  "limits": {
+    "en": "**Limits.** This is a planning model, not legal, tax, accounting, credit, or financing advice. Verify actual lease, taxes, demand, studio schedule and funding terms before acting. Sample figures are illustrative.",
+    "es": "**Límites.** Este es un modelo de planificación, no asesoría legal, fiscal, contable, crediticia ni financiera. Verifique contrato, impuestos, demanda, horarios y condiciones de financiación antes de actuar. Las cifras son ilustrativas."
+  },
+  "about_text": {
+    "en": "ColectivaCapital is a bilingual planning tool for independent wellness instructors exploring shared space and cooperative finance. Prepared for the Chicago Education Advocacy Cooperative (ChiEAC) by Hamze Haashi, Finance Fellow. See the handoff notes for implementation credits and review status.",
+    "es": "ColectivaCapital es una herramienta bilingüe para instructores independientes de bienestar que consideran compartir espacio y financiarse en cooperativa. Preparado para Chicago Education Advocacy Cooperative (ChiEAC) por Hamze Haashi, becario de finanzas. Consulte las notas de entrega para ver los créditos y el estado de revisión."
+  },
+  "duplicate_id": {
+    "en": "Instructor IDs must be unique.",
+    "es": "Los identificadores de instructores deben ser únicos."
+  },
+  "availability_format": {
+    "en": "Use availability such as Mon 18:00-21:00; Sat 08:00-12:00.",
+    "es": "Use un horario como Mon 18:00-21:00; Sat 08:00-12:00."
+  },
+  "bad_value": {
+    "en": "Check the value, required fields and limits.",
+    "es": "Revise el valor, los campos obligatorios y los límites."
+  },
+  "min_value": {
+    "en": "Minimum allowed: ",
+    "es": "Mínimo permitido: "
+  },
+  "max_value": {
+    "en": "Maximum allowed: ",
+    "es": "Máximo permitido: "
+  },
+  "bad_file": {
+    "en": "This file could not be read. Use a provided template or saved scenario.",
+    "es": "No se pudo leer este archivo. Use una plantilla o un escenario guardado."
+  },
+  "blank_file": {
+    "en": "No instructor rows found in the file.",
+    "es": "No se encontraron filas de instructores."
+  },
+  "file_size": {
+    "en": "The file is too large. Use a file under 1.5 MB and remove unrelated sheets.",
+    "es": "El archivo es demasiado grande. Use menos de 1.5 MB y elimine hojas ajenas."
+  },
+  "unsupported_xlsx": {
+    "en": "Use an XLSX file without macros or external workbook links.",
+    "es": "Use un archivo XLSX sin macros ni enlaces a otros libros."
+  },
+  "version": {
+    "en": "Scenario version not recognized.",
+    "es": "Versión de escenario no reconocida."
+  },
+  "scenario": {
+    "en": "Scenario",
+    "es": "Escenario"
+  },
+  "Mon": {
+    "en": "Monday",
+    "es": "Lunes"
+  },
+  "Tue": {
+    "en": "Tuesday",
+    "es": "Martes"
+  },
+  "Wed": {
+    "en": "Wednesday",
+    "es": "Miércoles"
+  },
+  "Thu": {
+    "en": "Thursday",
+    "es": "Jueves"
+  },
+  "Fri": {
+    "en": "Friday",
+    "es": "Viernes"
+  },
+  "Sat": {
+    "en": "Saturday",
+    "es": "Sábado"
+  },
+  "Sun": {
+    "en": "Sunday",
+    "es": "Domingo"
+  },
+  "equal": {
+    "en": "Equal",
+    "es": "Igual"
+  },
+  "attendance": {
+    "en": "Attendance",
+    "es": "Asistencia"
+  },
+  "hybrid": {
+    "en": "Hybrid",
+    "es": "Híbrido"
+  },
+  "informal": {
+    "en": "Informal cost-share",
+    "es": "Reparto informal"
+  },
+  "llc": {
+    "en": "Multi-member LLC",
+    "es": "LLC de varios miembros"
+  },
+  "coop": {
+    "en": "Worker cooperative",
+    "es": "Cooperativa de trabajo"
+  },
+  "hours": {
+    "en": "Space hours",
+    "es": "Horas de uso"
+  },
+  "classes": {
+    "en": "Classes taught",
+    "es": "Clases impartidas"
+  },
+  "individual": {
+    "en": "Keep individual revenue",
+    "es": "Mantener ingresos individuales"
+  },
+  "pooled": {
+    "en": "Pool all revenue",
+    "es": "Agrupar todos los ingresos"
+  },
+  "low": {
+    "en": "Low",
+    "es": "Baja"
+  },
+  "medium": {
+    "en": "Medium",
+    "es": "Media"
+  },
+  "high": {
+    "en": "High",
+    "es": "Alta"
+  },
+  "instructor_id": {
+    "en": "Instructor ID",
+    "es": "Identificador del instructor"
+  },
+  "display_name": {
+    "en": "Alias",
+    "es": "Seudónimo"
+  },
+  "discipline": {
+    "en": "Discipline",
+    "es": "Disciplina"
+  },
+  "classes_per_week": {
+    "en": "Classes per week",
+    "es": "Clases por semana"
+  },
+  "avg_attendance": {
+    "en": "Average students per class",
+    "es": "Promedio de alumnos por clase"
+  },
+  "price_per_class": {
+    "en": "Price per student per class (USD)",
+    "es": "Precio por alumno y clase (USD)"
+  },
+  "weeks_per_year": {
+    "en": "Teaching weeks per year",
+    "es": "Semanas lectivas por año"
+  },
+  "other_monthly_income": {
+    "en": "Other monthly income",
+    "es": "Otros ingresos mensuales"
+  },
+  "space_hours_per_week": {
+    "en": "Weekly space hours",
+    "es": "Horas de espacio por semana"
+  },
+  "current_space_cost_per_hour": {
+    "en": "Independent rent per hour",
+    "es": "Alquiler independiente por hora"
+  },
+  "insurance_monthly": {
+    "en": "Individual insurance / month",
+    "es": "Seguro individual / mes"
+  },
+  "software_monthly": {
+    "en": "Individual software / month",
+    "es": "Software individual / mes"
+  },
+  "marketing_monthly": {
+    "en": "Individual marketing / month",
+    "es": "Marketing individual / mes"
+  },
+  "equipment_value": {
+    "en": "Current equipment value",
+    "es": "Valor del equipo actual"
+  },
+  "equipment_life_months": {
+    "en": "Individual equipment life (months)",
+    "es": "Vida útil del equipo individual (meses)"
+  },
+  "per_class_variable_cost": {
+    "en": "Direct cost per class",
+    "es": "Costo directo por clase"
+  },
+  "per_student_variable_cost": {
+    "en": "Direct cost per student",
+    "es": "Costo directo por alumno"
+  },
+  "payment_fee_pct": {
+    "en": "Payment processing (%)",
+    "es": "Comisión de procesamiento (%)"
+  },
+  "admin_hours_per_week": {
+    "en": "Admin hours / week",
+    "es": "Horas administrativas / semana"
+  },
+  "admin_hourly_value": {
+    "en": "Admin value per hour",
+    "es": "Valor administrativo por hora"
+  },
+  "target_monthly_net_income": {
+    "en": "Target monthly net income",
+    "es": "Meta de ingreso neto mensual"
+  },
+  "available_capital": {
+    "en": "Cash buy-in",
+    "es": "Aporte en efectivo"
+  },
+  "in_kind_equipment_value": {
+    "en": "In-kind equipment value",
+    "es": "Valor del equipo aportado"
+  },
+  "sweat_equity_hours_per_month": {
+    "en": "Work hours credited to capital",
+    "es": "Horas de trabajo acreditadas al capital"
+  },
+  "availability_grid": {
+    "en": "Preferred scheduling windows",
+    "es": "Franjas horarias preferidas"
+  },
+  "risk_tolerance": {
+    "en": "Risk tolerance",
+    "es": "Tolerancia al riesgo"
+  },
+  "shared_lease_monthly": {
+    "en": "Shared lease / month",
+    "es": "Alquiler compartido / mes"
+  },
+  "square_feet": {
+    "en": "Studio size (square feet)",
+    "es": "Tamaño del estudio (pies cuadrados)"
+  },
+  "utilities_monthly": {
+    "en": "Utilities / month",
+    "es": "Servicios / mes"
+  },
+  "buildout_setup_cost": {
+    "en": "Upfront buildout cost",
+    "es": "Costo inicial de adecuación"
+  },
+  "shared_insurance_monthly": {
+    "en": "Shared insurance / month",
+    "es": "Seguro común / mes"
+  },
+  "shared_software_monthly": {
+    "en": "Shared software / month",
+    "es": "Software común / mes"
+  },
+  "shared_marketing_monthly": {
+    "en": "Shared marketing / month",
+    "es": "Marketing común / mes"
+  },
+  "shared_admin_monthly": {
+    "en": "Shared admin / month",
+    "es": "Administración común / mes"
+  },
+  "events_budget_monthly": {
+    "en": "Events budget / month",
+    "es": "Presupuesto de eventos / mes"
+  },
+  "available_space_hours_per_week": {
+    "en": "Weekly studio capacity (hours)",
+    "es": "Capacidad semanal del estudio (horas)"
+  },
+  "reserve_target_months": {
+    "en": "Target reserve (months)",
+    "es": "Meta de reserva (meses)"
+  },
+  "reserve_set_aside_pct": {
+    "en": "Surplus earmarked for reserve (%)",
+    "es": "Excedente destinado a reserva (%)"
+  },
+  "allocation_rule": {
+    "en": "Allocation rule",
+    "es": "Regla de reparto"
+  },
+  "hybrid_base_weight": {
+    "en": "Hybrid equal weight (0–1)",
+    "es": "Peso igual del híbrido (0–1)"
+  },
+  "patronage_basis": {
+    "en": "Patronage basis",
+    "es": "Base de reparto por participación"
+  },
+  "business_model": {
+    "en": "Business structure",
+    "es": "Estructura del negocio"
+  },
+  "forecast_years": {
+    "en": "Forecast years (3–5)",
+    "es": "Años de proyección (3–5)"
+  },
+  "rent_escalator_pct": {
+    "en": "Annual rent escalation (%)",
+    "es": "Incremento anual del alquiler (%)"
+  },
+  "attendance_growth_pct": {
+    "en": "Annual attendance growth (%)",
+    "es": "Crecimiento anual de asistencia (%)"
+  },
+  "price_growth_pct": {
+    "en": "Annual price growth (%)",
+    "es": "Crecimiento anual del precio (%)"
+  },
+  "cost_inflation_pct": {
+    "en": "Annual cost inflation (%)",
+    "es": "Inflación anual de costos (%)"
+  },
+  "discount_rate_pct": {
+    "en": "Discount rate (%)",
+    "es": "Tasa de descuento (%)"
+  },
+  "shared_equipment_cost": {
+    "en": "Shared equipment cost",
+    "es": "Costo de equipo común"
+  },
+  "shared_equipment_life_months": {
+    "en": "Shared equipment life (months)",
+    "es": "Vida útil del equipo común (meses)"
+  },
+  "sublet_hours_per_week": {
+    "en": "Planned sublet hours / week",
+    "es": "Horas previstas de subarriendo / semana"
+  },
+  "sublet_rate": {
+    "en": "Sublet rate / hour",
+    "es": "Tarifa de subarriendo / hora"
+  },
+  "retained_admin_pct": {
+    "en": "Individual admin retained (%)",
+    "es": "Administración individual que se mantiene (%)"
+  },
+  "retained_insurance_pct": {
+    "en": "Individual insurance retained (%)",
+    "es": "Seguro individual que se mantiene (%)"
+  },
+  "retained_equipment_pct": {
+    "en": "Individual equipment amortization retained (%)",
+    "es": "Amortización individual que se mantiene (%)"
+  },
+  "retained_marketing_pct": {
+    "en": "Individual marketing retained (%)",
+    "es": "Marketing individual que se mantiene (%)"
+  },
+  "retained_software_pct": {
+    "en": "Individual software retained (%)",
+    "es": "Software individual que se mantiene (%)"
+  },
+  "use_gap_threshold_pct": {
+    "en": "Cost minus usage flag (percentage points)",
+    "es": "Umbral costo menos uso (puntos porcentuales)"
+  },
+  "affordability_threshold_pct": {
+    "en": "Cost-to-revenue flag (%)",
+    "es": "Umbral costo sobre ingresos (%)"
+  },
+  "opening_reserve": {
+    "en": "Opening cash reserve",
+    "es": "Reserva inicial en efectivo"
+  },
+  "sweat_equity_rate": {
+    "en": "Work credit per hour",
+    "es": "Crédito por hora de trabajo"
+  },
+  "capital_return_pct": {
+    "en": "Annual LLC capital return cap (%)",
+    "es": "Tope de rendimiento anual al capital LLC (%)"
+  },
+  "patronage_payout_pct": {
+    "en": "Patronage share of remaining surplus (%)",
+    "es": "Porción del excedente para el reparto (%)"
+  },
+  "revenue_mode": {
+    "en": "Revenue arrangement",
+    "es": "Modalidad de ingresos"
+  },
+  "informal_setup": {
+    "en": "Informal structure setup",
+    "es": "Gasto inicial de reparto informal"
+  },
+  "informal_admin_monthly": {
+    "en": "Informal additional admin / month",
+    "es": "Administración adicional informal / mes"
+  },
+  "llc_setup": {
+    "en": "LLC setup",
+    "es": "Gasto inicial de LLC"
+  },
+  "llc_admin_monthly": {
+    "en": "LLC additional admin / month",
+    "es": "Administración adicional de LLC / mes"
+  },
+  "coop_setup": {
+    "en": "Cooperative setup",
+    "es": "Gasto inicial de cooperativa"
+  },
+  "coop_admin_monthly": {
+    "en": "Cooperative additional admin / month",
+    "es": "Administración adicional de cooperativa / mes"
+  },
+  "equipment_cycle_years": {
+    "en": "Shared equipment replacement cycle (years)",
+    "es": "Ciclo de reposición de equipo común (años)"
+  },
+  "annual_ind_net": {
+    "en": "Independent annual net",
+    "es": "Resultado anual independiente"
+  },
+  "member_more": {
+    "en": "More instructor inputs: costs, contributions and income target",
+    "es": "Más datos del instructor: costos, aportes y meta de ingresos"
+  },
+  "shared_more": {
+    "en": "More studio inputs: expenses, reserves and forecast assumptions",
+    "es": "Más datos del estudio: gastos, reservas y supuestos de proyección"
+  },
+  "member_count": {
+    "en": "Instructors",
+    "es": "Instructores"
+  },
+  "check_overlap": {
+    "en": "The sample has overlapping time slots. See Compare costs before assuming the schedule works.",
+    "es": "En el ejemplo coinciden algunos horarios. Revise Comparar costos antes de dar por hecho que el horario funciona."
+  },
+  "show_chart": {
+    "en": "See the cost chart",
+    "es": "Ver el gráfico de costos"
+  },
+  "save_rule": {
+    "en": "Use this split throughout the project",
+    "es": "Usar este reparto en todo el proyecto"
+  },
+  "preview_rule": {
+    "en": "This is a preview. Use the button above to apply this split to your forecast and downloads.",
+    "es": "Esto es una vista previa. Pulse el botón para aplicar este reparto a la proyección y las descargas."
+  }
+}

@@ -1,0 +1,6 @@
+instructor_id,display_name,discipline,classes_per_week,avg_attendance,price_per_class,weeks_per_year,other_monthly_income,space_hours_per_week,current_space_cost_per_hour,insurance_monthly,software_monthly,marketing_monthly,equipment_value,equipment_life_months,per_class_variable_cost,payment_fee_pct,admin_hours_per_week,admin_hourly_value,target_monthly_net_income,available_capital,in_kind_equipment_value,sweat_equity_hours_per_month,availability_grid,risk_tolerance
+I1,Maestra A,Vinyasa yoga,8,9,18,48.0,300.0,10,40,25.0,30.0,60.0,900.0,36.0,6.0,3.0,3.0,25.0,1800.0,1500.0,500.0,6.0,Mon 6-9pm; Wed 6-9pm; Sat 8am-12pm,medium
+I2,Maestro B,Mat Pilates,5,7,22,48.0,300.0,6,45,25.0,30.0,60.0,900.0,36.0,6.0,3.0,3.0,25.0,1800.0,1500.0,500.0,6.0,Mon 6-9pm; Wed 6-9pm; Sat 8am-12pm,medium
+I3,Maestra C,Latin dance fitness,6,14,12,48.0,300.0,7,35,25.0,30.0,60.0,900.0,36.0,6.0,3.0,3.0,25.0,1800.0,1500.0,500.0,6.0,Mon 6-9pm; Wed 6-9pm; Sat 8am-12pm,medium
+I4,Maestro D,Meditation and breathwork,4,8,15,48.0,300.0,4,40,25.0,30.0,60.0,900.0,36.0,6.0,3.0,3.0,25.0,1800.0,1500.0,500.0,6.0,Mon 6-9pm; Wed 6-9pm; Sat 8am-12pm,medium
+I5,Maestra E,Kids' movement,5,10,14,48.0,300.0,6,35,25.0,30.0,60.0,900.0,36.0,6.0,3.0,3.0,25.0,1800.0,1500.0,500.0,6.0,Mon 6-9pm; Wed 6-9pm; Sat 8am-12pm,medium
